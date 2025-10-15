@@ -185,13 +185,13 @@ Prema korisničkim zahtjevima vlasnika IT trgovine nisu identificirani dodatni n
 
 ## 5. Skice zaslona
 ### 5.1. Skica zaslona za pretraživanje računalnih komponenti
-![image](https://github.com/foivz/pi2025-zadace-DorijanGegac/blob/master/Documentation/Skica%20zaslona%20za%20prikaz%20ra%C4%8Dunalnih%20komponenti.JPG)
+![image](https://github.com/Gegach/PC_Picker/blob/master/Documentation/Skica%20zaslona%20za%20prikaz%20ra%C4%8Dunalnih%20komponenti.JPG)
 ### 5.2. Skica zaslona za prikaz računalne konfiguracije
-![image](https://github.com/foivz/pi2025-zadace-DorijanGegac/blob/master/Documentation/Skica%20zaslona%20za%20prikaz%20ra%C4%8Dunalnih%20konfiguracija.JPG)
+![image](https://github.com/Gegach/PC_Picker/blob/master/Documentation/Skica%20zaslona%20za%20prikaz%20ra%C4%8Dunalnih%20konfiguracija.JPG)
 ### 5.3. Skica zaslona za unos novih komponenti od strane zaposlenika
-![image](https://github.com/foivz/pi2025-zadace-DorijanGegac/blob/master/Documentation/Skica%20zaslona%20za%20unos%20nove%20komponente.JPG)
+![image](https://github.com/Gegach/PC_Picker/blob/master/Documentation/Skica%20zaslona%20za%20unos%20nove%20komponente.JPG)
 ### 5.4. Skica zaslona za pregled računalnih konfiguracija kreiranih od strane korisnika
-![image](https://github.com/foivz/pi2025-zadace-DorijanGegac/blob/master/Documentation/Prikaz%20zaslona%20za%20pregled%20ra%C4%8Dunalnih%20konfiguracija%20kupaca.JPG)
+![image](https://github.com/Gegach/PC_Picker/blob/master/Documentation/Prikaz%20zaslona%20za%20pregled%20ra%C4%8Dunalnih%20konfiguracija%20kupaca.JPG)
 
 
 
